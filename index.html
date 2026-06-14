@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador PMBSO 2027-2029</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Municipalidad Distrital de Santa Esperanza</p>
+      <h1>Simulador PMBSO 2027-2029</h1>
+    </div>
+    <button id="helpToggle" class="btn btn-secondary" type="button" aria-controls="normativePanel" aria-expanded="false">Ayuda normativa</button>
+  </header>
+
+  <nav class="progress-shell" aria-label="Progreso de la simulación">
+    <ol id="phaseProgress" class="phase-progress"></ol>
+  </nav>
+
+  <main class="layout">
+    <section id="app" class="main-panel" tabindex="-1"></section>
+    <aside id="normativePanel" class="normative-panel" aria-label="Ayuda normativa">
+      <div class="panel-title">
+        <h2>Ayuda normativa</h2>
+        <button id="helpClose" class="icon-btn" type="button" aria-label="Cerrar ayuda normativa">×</button>
+      </div>
+      <div id="normativeContent"></div>
+    </aside>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
